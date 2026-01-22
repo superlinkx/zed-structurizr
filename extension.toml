@@ -1,0 +1,11 @@
+id = "structurizr"
+name = "Structurizr"
+version = "0.0.1"
+schema_version = 1
+authors = ["Alyx Holms <superlinkx@gmail.com>"]
+description = "Syntax highlighting for Structurizr DSL (C4 architecture modeling)"
+repository = "https://github.com/superlinkx/structurizr"
+
+[grammars.structurizr]
+repository = "https://github.com/josteink/tree-sitter-structurizr"
+rev = "82b63b2d13d5020d48f0e66621c9ed4d826d6a37"
